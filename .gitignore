@@ -1,0 +1,20 @@
+# Model binaries (hosted on Hugging Face)
+*.gguf
+*.gguf_file
+*.rknn
+*.onnx
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.npy
+
+# Python / Build / Logs
+__pycache__/
+*.pyc
+.venv/
+venv/
+build/
+*.log
+*.pid
+.DS_Store
